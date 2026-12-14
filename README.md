@@ -4,12 +4,9 @@ Personal portfolio site hosted on GitHub Pages: [kundan-kumar-singh.github.io](h
 
 ## Local development
 
-```bash
-npm install
-gulp watch   # recompiles SCSS and JS on change
-```
+No build step. Open `index.html` in a browser, or run `python3 -m http.server`.
 
-Open `index.html` in a browser or use a local static server.
+Files: `index.html`, `css/site.css`, `js/main.js`. Press ⌘K / Ctrl+K on the site for the command menu.
 
 ### Custom profile photo
 
@@ -21,7 +18,7 @@ The downloadable resume lives at `assets/kundan_resume.pdf`. Replace that file t
 
 ## Stack
 
-- HTML / CSS / JavaScript
-- Bootstrap grid
+- Vanilla HTML / CSS / JavaScript (no frameworks)
+- Fraunces, Inter and JetBrains Mono
 - Font Awesome icons
 - Formspree contact form

@@ -1,660 +1,352 @@
 <!DOCTYPE html>
-<html class="no-js" lang="en">
+<html lang="en">
 
 <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Kundan Kumar Singh | Member of Technical Staff</title>
-    <meta name="description" content="Portfolio of Kundan Kumar Singh — Member of Technical Staff at Flexera with 7+ years building scalable backend systems, MSP platforms, and cloud-native services in Go, Kubernetes, and AWS.">
+    <title>Kundan Kumar Singh — Backend Engineer</title>
+    <meta name="description" content="Kundan Kumar Singh — Member of Technical Staff at Flexera with 7+ years building scalable backend systems, MSP platforms, and cloud-native services in Go, Kubernetes, and AWS.">
     <meta name="author" content="Kundan Kumar Singh">
-    <meta name="theme-color" content="#0f172a">
-    <meta property="og:title" content="Kundan Kumar Singh | Backend Software Engineer">
-    <meta property="og:description" content="Member of Technical Staff at Flexera. Backend engineer specializing in scalable architectures, FinOps, and cloud-native services.">
+    <meta name="theme-color" content="#0a0b0d">
+    <meta property="og:title" content="Kundan Kumar Singh — Backend Engineer · Go, Kubernetes, AWS">
+    <meta property="og:description" content="Member of Technical Staff at Flexera. Backend systems that scale, from design to production.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://kundan-kumar-singh.github.io/">
+    <meta property="og:image" content="https://avatars.githubusercontent.com/u/81850743?v=4">
+    <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://kundan-kumar-singh.github.io/">
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/styles.css" rel="stylesheet">
-    <link href="css/portfolio.css" rel="stylesheet">
-    <link href="css/interactive.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/site.css">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Person","name":"Kundan Kumar Singh","jobTitle":"Member of Technical Staff","worksFor":{"@type":"Organization","name":"Flexera"},"url":"https://kundan-kumar-singh.github.io/","sameAs":["https://github.com/kundan-kumar-singh","https://www.linkedin.com/in/kundan--singh/"],"alumniOf":"National Institute of Technology, Warangal"}
+    </script>
     <script>
         (function () {
-            var saved = localStorage.getItem('theme');
-            var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-            if (saved === 'dark' || (!saved && prefersDark)) {
-                document.documentElement.setAttribute('data-theme', 'dark');
+            var t = localStorage.getItem('theme');
+            if (t === 'light' || (!t && window.matchMedia('(prefers-color-scheme: light)').matches)) {
+                document.documentElement.setAttribute('data-theme', 'light');
             }
         })();
     </script>
 </head>
 
 <body>
-    <div id="scroll-progress" aria-hidden="true"></div>
-    <button id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
-        <i class="fa fa-moon-o theme-icon-dark" aria-hidden="true"></i>
-        <i class="fa fa-sun-o theme-icon-light" aria-hidden="true"></i>
-    </button>
-    <div id="mobile-menu-open" class="shadow-large">
-        <i class="fa fa-bars" aria-hidden="true"></i>
-    </div>
+    <a class="skip-link" href="#about">Skip to content</a>
+    <div id="progress" aria-hidden="true"></div>
 
-    <header>
-        <div id="mobile-menu-close">
-            <span>Close</span> <i class="fa fa-times" aria-hidden="true"></i>
-        </div>
-        <ul id="menu" class="shadow">
+    <nav class="nav" id="nav" aria-label="Primary">
+        <a class="brand" href="#top" aria-label="Kundan Kumar Singh — home"><span>KS</span></a>
+        <ul class="nav-links" id="nav-links">
             <li><a href="#about">About</a></li>
             <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
+            <li><a href="#work">Work</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
-    </header>
-
-    <div id="lead">
-        <div id="lead-content">
-            <img
-                class="hero-photo"
-                src="images/profile.jpg"
-                onerror="this.onerror=null;this.src='https://avatars.githubusercontent.com/u/81850743?v=4';"
-                alt="Kundan Kumar Singh"
-                width="140"
-                height="140"
-                loading="eager"
-            >
-            <p class="hero-eyebrow">Hello, I'm</p>
-            <h1>Kundan Kumar Singh</h1>
-            <h2>Member of Technical Staff</h2>
-            <p class="hero-location"><i class="fa fa-map-marker" aria-hidden="true"></i> Bengaluru, Karnataka</p>
-            <p class="hero-tagline">I design scalable backend systems, lead feature delivery, and build cloud-native platforms that drive adoption at scale.</p>
-            <div class="hero-actions">
-                <a href="assets/kundan_resume.pdf" class="btn-rounded-white no-scroll" target="_blank" rel="noopener noreferrer">
-                    <i class="fa fa-download" aria-hidden="true"></i> Download Resume
-                </a>
-                <a href="#projects" class="btn-rounded-outline">View Projects</a>
-                <a href="https://github.com/kundan-kumar-singh" target="_blank" rel="noopener noreferrer" class="btn-rounded-outline no-scroll">
-                    <i class="fa fa-github" aria-hidden="true"></i> GitHub
-                </a>
-                <a href="https://www.linkedin.com/in/kundan--singh/" target="_blank" rel="noopener noreferrer" class="btn-rounded-outline no-scroll">
-                    <i class="fa fa-linkedin" aria-hidden="true"></i> LinkedIn
-                </a>
-            </div>
-        </div>
-        <div id="lead-overlay"></div>
-        <div id="lead-down">
-            <span><i class="fa fa-chevron-down" aria-hidden="true"></i></span>
-        </div>
-    </div>
-
-    <div id="about">
-        <div class="container">
-            <div class="row about-row">
-                <div class="col-md-4 about-photo-col">
-                    <h2 class="heading">About Me</h2>
-                    <img
-                        class="about-photo reveal"
-                        src="images/profile.jpg"
-                        onerror="this.onerror=null;this.src='https://avatars.githubusercontent.com/u/81850743?v=4';"
-                        alt="Portrait of Kundan Kumar Singh"
-                        width="220"
-                        height="220"
-                        loading="lazy"
-                    >
-                </div>
-                <div class="col-md-8 about-text-col">
-                    <p>
-                        Member of Technical Staff at Flexera with 7+ years of experience building reliable,
-                        high-performance backend systems across FinOps, fintech, HR tech, and enterprise software.
-                        I specialize in scalable architecture, Go-based microservices, Kubernetes deployments,
-                        and leading features from design through production.
-                    </p>
-                    <div class="about-highlights">
-                        <div class="highlight-card">
-                            <span class="highlight-value" data-value="1500">1,500+</span>
-                            <span class="highlight-label">Customers Onboarded (MSP)</span>
-                        </div>
-                        <div class="highlight-card">
-                            <span class="highlight-value" data-value="85">85%</span>
-                            <span class="highlight-label">Code Coverage Achieved</span>
-                        </div>
-                        <div class="highlight-card">
-                            <span class="highlight-value" data-value="7">7+</span>
-                            <span class="highlight-label">Years Experience</span>
-                        </div>
-                        <div class="highlight-card">
-                            <span class="highlight-value">NIT</span>
-                            <span class="highlight-label">Warangal</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div id="experience" class="background-alt">
-        <h2 class="heading">Experience</h2>
-        <div id="experience-timeline">
-
-            <div data-date="Dec 2022 – Present" data-logo="images/logos/flexera.svg" data-company="Flexera">
-                <h3>Flexera Software India LLP</h3>
-                <h4>Member of Technical Staff · Bengaluru</h4>
-                <ul>
-                    <li>Led design and development of the MSP feature, onboarding 1,500 customers within 6 months and driving product adoption at scale.</li>
-                    <li>Created scalable, secure system architectures aligned with high-performance and long-term maintainability goals.</li>
-                    <li>Directed coding, testing, and deployment while resolving technical challenges and optimizing production solutions.</li>
-                    <li>Collaborated with clients on requirements, progress updates, and issue resolution; authored customer-facing documentation and technical reports.</li>
-                </ul>
-            </div>
-
-            <div data-date="Aug 2021 – Nov 2022" data-logo="images/logos/ncr.svg" data-company="NCR Corporation">
-                <h3>NCR (NCR Voyix)</h3>
-                <h4>Software Engineer II · Hyderabad</h4>
-                <ul>
-                    <li>Crafted efficient solutions with optimal complexity, focusing on performance and scalability.</li>
-                    <li>Promoted to Project Owner within two months for exceptional performance and technical leadership.</li>
-                    <li>Increased code coverage from 30% to 85%, significantly improving reliability and maintainability.</li>
-                </ul>
-            </div>
-
-            <div data-date="Nov 2019 – July 2021" data-logo="images/logos/dbs.svg" data-company="DBS Bank">
-                <h3>DBS Bank</h3>
-                <h4>Analyst · Hyderabad</h4>
-                <ul>
-                    <li>Designed and maintained APIs using Golang, delivering robust and scalable backend services.</li>
-                    <li>Earned Silver Titan Certification in Cybersecurity of Applications for securing application environments.</li>
-                </ul>
-            </div>
-
-            <div data-date="July 2018 – Nov 2019" data-logo="images/logos/phenom.svg" data-company="Phenom People">
-                <h3>Phenom People Pvt. Ltd</h3>
-                <h4>Product Development Engineer · Hyderabad</h4>
-                <ul>
-                    <li>Developed and maintained web applications using Java for backend and jQuery for frontend.</li>
-                    <li>Contributed across the full SDLC — from feature design and implementation to deployment.</li>
-                </ul>
-            </div>
-        </div>
-    </div>
-
-    <div id="certifications">
-        <h2 class="heading">Certifications</h2>
-        <div class="cert-grid">
-            <div class="cert-card reveal shadow-large">
-                <i class="fa fa-shield cert-icon" aria-hidden="true"></i>
-                <h3>Silver Titan Certification</h3>
-                <p>Cybersecurity of Applications — DBS Bank</p>
-            </div>
-        </div>
-    </div>
-
-    <div id="education">
-        <h2 class="heading">Education</h2>
-        <div class="education-block">
-            <h3>National Institute of Technology, Warangal</h3>
-            <span class="education-date">July 2018</span>
-            <h4>Master of Computer Applications (MCA)</h4>
-            <p>Focused on software engineering, algorithms, and computer systems.</p>
-        </div>
-        <div class="education-block">
-            <h3>St. Xavier's College, Ranchi</h3>
-            <span class="education-date">April 2015</span>
-            <h4>Bachelor of Science — Major in Mathematics</h4>
-            <p>Strong foundation in analytical thinking, logic, and problem solving.</p>
-        </div>
-    </div>
-
-    <div id="projects" class="background-alt">
-        <h2 class="heading">Projects</h2>
-        <p class="section-subtitle">Selected open-source work from my GitHub profile.</p>
-        <div class="container">
-            <div class="project-filters">
-                <button class="filter-btn active" data-filter="all" type="button">All</button>
-                <button class="filter-btn" data-filter="go" type="button">Go</button>
-                <button class="filter-btn" data-filter="open-source" type="button">Open Source</button>
-                <button class="filter-btn" data-filter="profile" type="button">Profile</button>
-            </div>
-            <div class="row project-grid">
-
-                <div class="project-card shadow-large reveal" data-tags="go,rest api,testing">
-                    <div class="project-card-header">
-                        <i class="fa fa-globe project-icon" aria-hidden="true"></i>
-                        <span class="project-lang">Go</span>
-                    </div>
-                    <h3>FIFA World Cup Web Service</h3>
-                    <p>
-                        RESTful web service in Go exposing FIFA World Cup data with clean HTTP handlers,
-                        routing, and test coverage.
-                    </p>
-                    <div class="project-tags">
-                        <span>REST API</span>
-                        <span>HTTP</span>
-                        <span>Testing</span>
-                    </div>
-                    <a href="https://github.com/kundan-kumar-singh/golang-fifa-world-cup-web-service" target="_blank" rel="noopener noreferrer" class="project-link no-scroll">
-                        View on GitHub <i class="fa fa-external-link" aria-hidden="true"></i>
-                    </a>
-                </div>
-
-                <div class="project-card shadow-large reveal" data-tags="go,dsa,open-source">
-                    <div class="project-card-header">
-                        <i class="fa fa-code project-icon" aria-hidden="true"></i>
-                        <span class="project-lang">Go</span>
-                    </div>
-                    <h3>Algorithms &amp; Data Structures</h3>
-                    <p>
-                        Collection of algorithm implementations in Go — sorting, searching, graphs,
-                        trees, dynamic programming, and classic interview problems.
-                    </p>
-                    <div class="project-tags">
-                        <span>DSA</span>
-                        <span>Graphs</span>
-                        <span>Recursion</span>
-                    </div>
-                    <a href="https://github.com/kundan-kumar-singh/codes" target="_blank" rel="noopener noreferrer" class="project-link no-scroll">
-                        View on GitHub <i class="fa fa-external-link" aria-hidden="true"></i>
-                    </a>
-                </div>
-
-                <div class="project-card shadow-large reveal" data-tags="github,profile,open-source">
-                    <div class="project-card-header">
-                        <i class="fa fa-user project-icon" aria-hidden="true"></i>
-                        <span class="project-lang">GitHub</span>
-                    </div>
-                    <h3>GitHub Profile</h3>
-                    <p>
-                        My GitHub profile README and pinned repositories showcasing backend projects,
-                        learning work, and contributions.
-                    </p>
-                    <div class="project-tags">
-                        <span>Open Source</span>
-                        <span>Profile</span>
-                    </div>
-                    <a href="https://github.com/kundan-kumar-singh/kundan-kumar-singh" target="_blank" rel="noopener noreferrer" class="project-link no-scroll">
-                        View on GitHub <i class="fa fa-external-link" aria-hidden="true"></i>
-                    </a>
-                </div>
-
-            </div>
-        </div>
-    </div>
-
-    <div id="skills">
-        <h2 class="heading">Skills &amp; Tools</h2>
-        <div class="skills-grid">
-            <div class="skill-group reveal">
-                <h3>Languages</h3>
-                <ul>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">Go</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="90" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">Java</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="75" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">Python</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="80" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">C++</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="65" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">C</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="60" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">Shell</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="70" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                </ul>
-            </div>
-            <div class="skill-group reveal">
-                <h3>Backend &amp; Cloud</h3>
-                <ul>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">FinOps</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="85" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">REST APIs</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="90" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">Microservices</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="88" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">Kubernetes</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="80" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">AWS</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="85" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">Azure</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="70" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                </ul>
-            </div>
-            <div class="skill-group reveal">
-                <h3>Databases &amp; Data</h3>
-                <ul>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">MongoDB</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="75" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">SQL</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="80" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">Redis</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="70" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">BigQuery</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="60" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">Databricks</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="60" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">Druid</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="50" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                </ul>
-            </div>
-            <div class="skill-group reveal">
-                <h3>Tools &amp; Platforms</h3>
-                <ul>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">Jira</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="85" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">CloudWatch</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="80" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">Kinesis</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="70" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">Amazon SQS</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="75" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">Amazon SNS</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="70" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">PagerDuty</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="65" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                </ul>
-            </div>
-            <div class="skill-group reveal">
-                <h3>Core CS</h3>
-                <ul>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">Data Structures</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="85" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">Algorithms</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="90" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">System Design</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="88" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="skill-row">
-                            <span class="skill-name">Problem Solving</span>
-                            <div class="skill-bar">
-                                <div class="skill-fill" data-value="92" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </div>
-
-    <div id="contact">
-        <h2>Get in Touch</h2>
-        <p class="contact-intro">Open to backend engineering roles, collaborations, and interesting technical conversations.</p>
-        <div class="contact-links">
-            <a href="mailto:kundan_kumar_singh@outlook.com" class="contact-chip no-scroll" id="email-link">
-                <i class="fa fa-envelope" aria-hidden="true"></i> kundan_kumar_singh@outlook.com
-            </a>
-            <button id="copy-email" class="contact-chip copy-button" type="button">
-                <i class="fa fa-clipboard" aria-hidden="true"></i> Copy Email
+        <div class="nav-tools">
+            <button class="kbd-btn" id="open-palette" type="button" aria-label="Open command menu">
+                <i class="fa fa-search" aria-hidden="true"></i><span>Search</span><kbd>⌘K</kbd>
             </button>
-            <a href="tel:+919905034764" class="contact-chip no-scroll">
-                <i class="fa fa-phone" aria-hidden="true"></i> (+91) 9905034764
-            </a>
-            <a href="https://www.linkedin.com/in/kundan--singh/" target="_blank" rel="noopener noreferrer" class="contact-chip no-scroll">
-                <i class="fa fa-linkedin" aria-hidden="true"></i> LinkedIn
-            </a>
-            <a href="https://github.com/kundan-kumar-singh" target="_blank" rel="noopener noreferrer" class="contact-chip no-scroll">
-                <i class="fa fa-github" aria-hidden="true"></i> GitHub
-            </a>
-            <a href="assets/kundan_resume.pdf" target="_blank" rel="noopener noreferrer" class="contact-chip no-scroll">
-                <i class="fa fa-file-pdf-o" aria-hidden="true"></i> Resume
-            </a>
+            <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme">
+                <i class="fa fa-moon-o t-dark" aria-hidden="true"></i><i class="fa fa-sun-o t-light" aria-hidden="true"></i>
+            </button>
+            <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false">
+                <i class="fa fa-bars" aria-hidden="true"></i>
+            </button>
         </div>
-        <div id="contact-form">
-            <form method="POST" action="https://formspree.io/f/xyyojgpe">
-                <input type="hidden" name="_subject" value="Contact request from personal website" />
-                <input type="email" name="email" placeholder="Your email" required>
-                <textarea name="message" placeholder="Your message" required></textarea>
-                <button type="submit">Send Message</button>
-                <div id="form-message" class="form-message visually-hidden" role="status"></div>
-            </form>
-        </div>
-    </div>
+    </nav>
 
-    <footer>
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-5 copyright">
-                    <p>Copyright &copy; <span id="year"></span> Kundan Kumar Singh</p>
+    <main id="top">
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-bg" aria-hidden="true"></div>
+            <div class="wrap hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="pulse"></span> Open to conversations · Bengaluru, India</p>
+                    <h1>Backend systems,<br>built to <em>scale</em><br>and built to last.</h1>
+                    <p class="lede">I'm Kundan, a Member of Technical Staff at Flexera. I design cloud-native platforms in Go, Kubernetes and AWS, and lead features from first design to production.</p>
+                    <div class="cta-row">
+                        <a class="btn btn-primary" href="assets/kundan_resume.pdf" target="_blank" rel="noopener noreferrer"><i class="fa fa-download" aria-hidden="true"></i> Resume</a>
+                        <a class="btn btn-ghost" href="#work">Selected work <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+                        <a class="btn-link" href="https://github.com/kundan-kumar-singh" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa fa-github" aria-hidden="true"></i></a>
+                        <a class="btn-link" href="https://www.linkedin.com/in/kundan--singh/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
+                    </div>
                 </div>
-                <div class="col-sm-2 top">
-                    <span id="to-top"><i class="fa fa-chevron-up" aria-hidden="true"></i></span>
-                </div>
-                <div class="col-sm-5 social">
-                    <ul>
-                        <li>
-                            <a href="https://github.com/kundan-kumar-singh" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-                                <i class="fa fa-github" aria-hidden="true"></i>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://stackoverflow.com/" target="_blank" rel="noopener noreferrer" aria-label="Stack Overflow">
-                                <i class="fa fa-stack-overflow" aria-hidden="true"></i>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://www.linkedin.com/in/kundan--singh/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                                <i class="fa fa-linkedin" aria-hidden="true"></i>
-                            </a>
-                        </li>
-                    </ul>
+
+                <aside class="term card spot reveal" aria-label="Profile summary">
+                    <div class="term-bar">
+                        <i></i><i></i><i></i><span>~/kundan — zsh</span>
+                    </div>
+                    <div class="term-body">
+                        <div class="term-photo">
+                            <img src="images/profile.jpg" onerror="this.onerror=null;this.src='https://avatars.githubusercontent.com/u/81850743?v=4';" alt="Kundan Kumar Singh" width="72" height="72">
+                            <div>
+                                <p class="prompt"><b>$</b> whoami</p>
+                                <p class="out strong">kundan-kumar-singh</p>
+                            </div>
+                        </div>
+                        <dl>
+                            <div><dt>role</dt><dd>Member of Technical Staff</dd></div>
+                            <div><dt>company</dt><dd>Flexera</dd></div>
+                            <div><dt>experience</dt><dd>7+ years</dd></div>
+                            <div><dt>stack</dt><dd>Go · Kubernetes · AWS</dd></div>
+                            <div><dt>domains</dt><dd>FinOps · Fintech · HR tech</dd></div>
+                            <div><dt>education</dt><dd>MCA, NIT Warangal</dd></div>
+                            <div><dt>status</dt><dd><span class="ok">● available to talk</span></dd></div>
+                        </dl>
+                        <p class="prompt"><b>$</b> <span class="caret"></span></p>
+                    </div>
+                </aside>
+            </div>
+
+            <div class="wrap">
+                <ul class="metrics">
+                    <li class="reveal"><strong data-count="1500" data-suffix="+">1,500+</strong><span>customers onboarded to the MSP platform in 6 months</span></li>
+                    <li class="reveal"><strong data-count="85" data-suffix="%">85%</strong><span>code coverage, up from 30%</span></li>
+                    <li class="reveal"><strong data-count="7" data-suffix="+">7+</strong><span>years shipping production backends</span></li>
+                    <li class="reveal"><strong data-count="4">4</strong><span>companies across fintech, HR tech and cloud</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="section">
+            <div class="wrap split">
+                <header class="sec-head">
+                    <p class="sec-no">01</p>
+                    <h2>About</h2>
+                </header>
+                <div class="prose reveal">
+                    <p class="big">I care about backends that are boring in the best way: predictable, observable and easy to change.</p>
+                    <p>With more than seven years across FinOps, fintech, HR tech and enterprise software, I specialise in scalable architecture, Go microservices and Kubernetes deployments. I'm happiest owning a feature end to end: shaping the design, writing and testing the code, shipping it, and talking to the customers who use it.</p>
+                    <p>Outside of work I keep my fundamentals sharp with algorithm and data-structure practice in Go.</p>
                 </div>
             </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section id="experience" class="section alt">
+            <div class="wrap">
+                <header class="sec-head row">
+                    <p class="sec-no">02</p>
+                    <h2>Experience</h2>
+                </header>
+
+                <ol class="timeline">
+                    <li class="job reveal">
+                        <div class="job-meta">
+                            <img src="images/logos/flexera.svg" alt="" width="40" height="40">
+                            <span class="mono">Dec 2022 — Present</span>
+                        </div>
+                        <div class="job-body card spot">
+                            <h3>Member of Technical Staff <span>· Flexera</span></h3>
+                            <p class="where mono">Bengaluru</p>
+                            <ul>
+                                <li>Led design and development of the MSP feature, onboarding <b>1,500 customers within 6 months</b> and driving adoption at scale.</li>
+                                <li>Created scalable, secure architectures aligned with high-performance and long-term maintainability goals.</li>
+                                <li>Directed coding, testing and deployment while resolving technical challenges and optimising production solutions.</li>
+                                <li>Worked with clients on requirements and issue resolution; authored customer-facing documentation and technical reports.</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="job reveal">
+                        <div class="job-meta">
+                            <img src="images/logos/ncr.svg" alt="" width="40" height="40">
+                            <span class="mono">Aug 2021 — Nov 2022</span>
+                        </div>
+                        <div class="job-body card spot">
+                            <h3>Software Engineer II <span>· NCR Voyix</span></h3>
+                            <p class="where mono">Hyderabad</p>
+                            <ul>
+                                <li>Crafted efficient solutions with optimal complexity, focused on performance and scalability.</li>
+                                <li>Promoted to <b>Project Owner within two months</b> for technical leadership.</li>
+                                <li>Raised code coverage <b>from 30% to 85%</b>, improving reliability and maintainability.</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="job reveal">
+                        <div class="job-meta">
+                            <img src="images/logos/dbs.svg" alt="" width="40" height="40">
+                            <span class="mono">Nov 2019 — Jul 2021</span>
+                        </div>
+                        <div class="job-body card spot">
+                            <h3>Analyst <span>· DBS Bank</span></h3>
+                            <p class="where mono">Hyderabad</p>
+                            <ul>
+                                <li>Designed and maintained APIs in Golang, delivering robust and scalable backend services.</li>
+                                <li>Earned the <b>Silver Titan Certification</b> in Cybersecurity of Applications.</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="job reveal">
+                        <div class="job-meta">
+                            <img src="images/logos/phenom.svg" alt="" width="40" height="40">
+                            <span class="mono">Jul 2018 — Nov 2019</span>
+                        </div>
+                        <div class="job-body card spot">
+                            <h3>Product Development Engineer <span>· Phenom People</span></h3>
+                            <p class="where mono">Hyderabad</p>
+                            <ul>
+                                <li>Built and maintained web applications with Java on the backend and jQuery on the frontend.</li>
+                                <li>Contributed across the full SDLC, from feature design to deployment.</li>
+                            </ul>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- WORK -->
+        <section id="work" class="section">
+            <div class="wrap">
+                <header class="sec-head row">
+                    <p class="sec-no">03</p>
+                    <h2>Selected work</h2>
+                </header>
+
+                <article class="feature card spot reveal">
+                    <div class="feature-copy">
+                        <p class="tag-line mono">Flagship · Flexera</p>
+                        <h3>MSP platform</h3>
+                        <p>I led the design and delivery of the Managed Service Provider capability, from architecture through production. It let service providers manage their own customers on the platform, and <b>1,500 customers were onboarded within six months of launch</b>.</p>
+                        <ul class="chips">
+                            <li>Go</li><li>Kubernetes</li><li>AWS</li><li>Microservices</li><li>System design</li>
+                        </ul>
+                    </div>
+                    <div class="feature-stat">
+                        <strong>1,500</strong>
+                        <span>customers in 6 months</span>
+                    </div>
+                </article>
+
+                <div class="grid3">
+                    <a class="card spot proj reveal" href="https://github.com/kundan-kumar-singh/golang-fifa-world-cup-web-service" target="_blank" rel="noopener noreferrer">
+                        <p class="tag-line mono">Go · REST API</p>
+                        <h3>FIFA World Cup Web Service</h3>
+                        <p>RESTful service exposing World Cup data, with clean HTTP handlers, routing and test coverage.</p>
+                        <span class="proj-link">View repository <i class="fa fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+                    <a class="card spot proj reveal" href="https://github.com/kundan-kumar-singh/codes" target="_blank" rel="noopener noreferrer">
+                        <p class="tag-line mono">Go · DSA</p>
+                        <h3>Algorithms &amp; Data Structures</h3>
+                        <p>Sorting, searching, graphs, trees, dynamic programming and classic interview problems, implemented in Go.</p>
+                        <span class="proj-link">View repository <i class="fa fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+                    <a class="card spot proj reveal" href="https://github.com/kundan-kumar-singh" target="_blank" rel="noopener noreferrer">
+                        <p class="tag-line mono">GitHub</p>
+                        <h3>More on GitHub</h3>
+                        <p>Pinned repositories, learning projects and open-source contributions, all in one place.</p>
+                        <span class="proj-link">Open profile <i class="fa fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="section alt">
+            <div class="wrap">
+                <header class="sec-head row">
+                    <p class="sec-no">04</p>
+                    <h2>Toolbox</h2>
+                </header>
+                <div class="bento">
+                    <div class="card spot reveal b-wide">
+                        <h3 class="mono">Languages</h3>
+                        <ul class="chips"><li class="hot">Go</li><li>Java</li><li>Python</li><li>C++</li><li>C</li><li>Shell</li></ul>
+                    </div>
+                    <div class="card spot reveal b-wide">
+                        <h3 class="mono">Backend &amp; cloud</h3>
+                        <ul class="chips"><li class="hot">Kubernetes</li><li class="hot">AWS</li><li>REST APIs</li><li>Microservices</li><li>FinOps</li><li>Azure</li></ul>
+                    </div>
+                    <div class="card spot reveal">
+                        <h3 class="mono">Data</h3>
+                        <ul class="chips"><li>MongoDB</li><li>SQL</li><li>Redis</li><li>BigQuery</li><li>Databricks</li><li>Druid</li></ul>
+                    </div>
+                    <div class="card spot reveal">
+                        <h3 class="mono">Messaging &amp; ops</h3>
+                        <ul class="chips"><li>Amazon SQS</li><li>Amazon SNS</li><li>Kinesis</li><li>CloudWatch</li><li>PagerDuty</li><li>Jira</li></ul>
+                    </div>
+                    <div class="card spot reveal">
+                        <h3 class="mono">Fundamentals</h3>
+                        <ul class="chips"><li>System design</li><li>Algorithms</li><li>Data structures</li><li>Problem solving</li></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section id="education" class="section">
+            <div class="wrap">
+                <header class="sec-head row">
+                    <p class="sec-no">05</p>
+                    <h2>Education &amp; credentials</h2>
+                </header>
+                <div class="grid3">
+                    <div class="card spot reveal">
+                        <p class="tag-line mono">2018</p>
+                        <h3>MCA</h3>
+                        <p>National Institute of Technology, Warangal</p>
+                    </div>
+                    <div class="card spot reveal">
+                        <p class="tag-line mono">2015</p>
+                        <h3>B.Sc. Mathematics</h3>
+                        <p>St. Xavier's College, Ranchi</p>
+                    </div>
+                    <div class="card spot reveal">
+                        <p class="tag-line mono">DBS Bank</p>
+                        <h3>Silver Titan</h3>
+                        <p>Certification in Cybersecurity of Applications</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="section contact">
+            <div class="wrap contact-grid">
+                <div>
+                    <p class="sec-no">06</p>
+                    <h2 class="contact-title">Let's build something <em>reliable</em>.</h2>
+                    <p class="lede">Open to backend engineering roles, collaborations and interesting technical conversations.</p>
+                    <div class="contact-list">
+                        <a href="mailto:kundan_kumar_singh@outlook.com"><i class="fa fa-envelope" aria-hidden="true"></i> kundan_kumar_singh@outlook.com</a>
+                        <button type="button" id="copy-email"><i class="fa fa-clipboard" aria-hidden="true"></i> <span>Copy email</span></button>
+                        <a href="https://www.linkedin.com/in/kundan--singh/" target="_blank" rel="noopener noreferrer"><i class="fa fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+                        <a href="https://github.com/kundan-kumar-singh" target="_blank" rel="noopener noreferrer"><i class="fa fa-github" aria-hidden="true"></i> GitHub</a>
+                    </div>
+                </div>
+                <form class="card spot form" id="contact-form" method="POST" action="https://formspree.io/f/xyyojgpe">
+                    <input type="hidden" name="_subject" value="Contact request from personal website">
+                    <label for="f-email">Your email</label>
+                    <input id="f-email" type="email" name="email" placeholder="you@company.com" required>
+                    <label for="f-msg">Message</label>
+                    <textarea id="f-msg" name="message" placeholder="What are you working on?" required></textarea>
+                    <button class="btn btn-primary" type="submit">Send message <i class="fa fa-arrow-right" aria-hidden="true"></i></button>
+                    <p id="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap foot">
+            <p>© <span id="year"></span> Kundan Kumar Singh</p>
+            <p class="mono">Press <kbd>⌘K</kbd> to navigate</p>
+            <a href="#top" aria-label="Back to top"><i class="fa fa-chevron-up" aria-hidden="true"></i></a>
         </div>
     </footer>
 
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
-    <script src="js/scripts.min.js"></script>
-    <script>
-    (function($){
-        // Animate skill bars when they enter the viewport
-        function setInitialSkillFill() {
-            $('.skill-fill').each(function(){
-                var $el = $(this);
-                $el.css('width', '0%');
-                $el.attr('aria-valuenow', 0);
-                // Add percentage label if not exists
-                if (!$el.next('.skill-percent').length) {
-                    $el.closest('.skill-row').append('<div class="skill-percent">0%</div>');
-                }
-            });
-        }
+    <!-- COMMAND PALETTE -->
+    <dialog id="palette" aria-label="Command menu">
+        <div class="pal-head"><i class="fa fa-search" aria-hidden="true"></i><input id="pal-input" type="text" placeholder="Jump to a section or run an action…" autocomplete="off" aria-label="Search commands"><kbd>esc</kbd></div>
+        <ul id="pal-list" role="listbox"></ul>
+    </dialog>
 
-        function revealSkillFill(el) {
-            var $el = $(el);
-            var v = parseInt($el.data('value'), 10) || 0;
-            $el.css('width', v + '%');
-            $el.attr('aria-valuenow', v);
-            $el.addClass('animated');
-            // Update percentage text
-            $el.closest('.skill-row').find('.skill-percent').text(v + '%');
-        }
-
-        $(function(){
-            setInitialSkillFill();
-
-            if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                var skillObserver = new IntersectionObserver(function(entries){
-                    entries.forEach(function(entry){
-                        if (entry.isIntersecting) {
-                            revealSkillFill(entry.target);
-                            skillObserver.unobserve(entry.target);
-                        }
-                    });
-                }, { threshold: 0.2 });
-
-                document.querySelectorAll('.skill-fill').forEach(function(el){
-                    skillObserver.observe(el);
-                });
-            } else {
-                $('.skill-fill').each(function(){ revealSkillFill(this); });
-            }
-        });
-    })(jQuery);
-    </script>
+    <script src="js/main.js"></script>
 </body>
 
 </html>
