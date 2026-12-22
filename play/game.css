@@ -1,0 +1,137 @@
+/* Lamplighter. The scene is always night; the page around it follows the site theme. */
+.game { padding: 28px 0 48px; }
+.g-top { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+.g-top h1 { font: 400 clamp(1.6rem, 4vw, 2.2rem)/1.1 var(--serif); }
+.g-back { color: var(--muted); font-size: .92rem; }
+.g-back:hover { color: var(--text); }
+.g-help { margin-top: 14px; color: var(--muted); font-size: .9rem; }
+kbd { font: 500 .8rem var(--sans); padding: 1px 6px; border: 1px solid var(--border-strong); border-radius: 5px; }
+
+.stage {
+    --dim: 0; --warm: #ffd58a;
+    position: relative; overflow: hidden; height: clamp(440px, 72vh, 620px);
+    border-radius: 20px; border: 1px solid var(--border-strong); color: #ebe8e2;
+    background: linear-gradient(#04060f, #0b1129 40%, #1a1d3d 72%, #2c2944);
+    isolation: isolate; user-select: none; -webkit-tap-highlight-color: transparent;
+}
+.sky, .shade, .road, .houses, .fog, .vignette { position: absolute; inset: 0; pointer-events: none; }
+
+/* Sky */
+.stars { position: absolute; top: 0; left: 0; width: 1px; height: 1px; border-radius: 50%; background: #fff; opacity: .55;
+    box-shadow: 40px 30px #fff, 95px 120px #fff, 170px 60px #fff, 250px 150px #fff, 300px 25px #fff, 380px 95px #fff, 450px 40px #fff, 530px 130px #fff,
+                600px 70px #fff, 680px 20px #fff, 740px 110px #fff, 820px 55px #fff, 905px 140px #fff, 980px 30px #fff, 1060px 90px #fff, 1130px 45px #fff,
+                130px 200px #fff, 420px 210px #fff, 700px 190px #fff, 1000px 205px #fff; }
+.stars.twinkle { width: 2px; height: 2px; opacity: .8; animation: twinkle 5s ease-in-out infinite alternate;
+    box-shadow: 70px 80px #fff, 220px 35px #fff, 360px 160px #fff, 510px 75px #fff, 650px 140px #fff, 860px 95px #fff, 1020px 160px #fff, 1100px 20px #fff; }
+.moon { position: absolute; top: 9%; right: 12%; width: 58px; height: 58px; border-radius: 50%;
+    background: radial-gradient(circle at 62% 38%, rgba(150, 140, 110, .35) 0 9%, transparent 10%),
+                radial-gradient(circle at 35% 62%, rgba(150, 140, 110, .3) 0 12%, transparent 13%),
+                radial-gradient(circle at 58% 72%, rgba(150, 140, 110, .25) 0 6%, transparent 7%),
+                radial-gradient(circle at 35% 30%, #fffbea, #ece3c3 55%, #c9bf9c);
+    box-shadow: 0 0 30px 6px rgba(240, 232, 200, .28), 0 0 120px 40px rgba(170, 180, 230, .12); }
+.cloud { position: absolute; height: 46px; border-radius: 50%; filter: blur(10px); opacity: .5;
+    background: radial-gradient(ellipse at 50% 60%, rgba(120, 128, 170, .35), transparent 70%); animation: drift 120s linear infinite; }
+.cloud.c1 { top: 14%; left: -30%; width: 38%; }
+.cloud.c2 { top: 26%; left: -60%; width: 52%; height: 60px; animation-duration: 170s; animation-delay: -60s; opacity: .35; }
+@keyframes drift { to { transform: translateX(260%); } }
+@keyframes twinkle { to { opacity: .35; } }
+
+/* Street scenery (drawn in index.html) */
+.houses { top: auto; bottom: 20%; width: 100%; height: 46%; stroke: none; }
+.skyline rect { fill: #111633; }
+.skyline .far-win { fill: #d9b273; opacity: calc(.35 - var(--dim) * .3); }
+.roof { fill: #0e111d; }
+.chim { fill: #2b2228; }
+.band { fill: rgba(255, 255, 255, .05); }
+.frame { fill: #191720; }
+.door { fill: #1d1418; }
+.step { fill: #34343f; }
+.sill { fill: #4b4655; }
+.win.unlit { fill: url(#glass-win); }
+.win.lit { fill: url(#glow-win); opacity: calc(1 - var(--dim) * .85); transition: opacity .4s; }
+.curtain { fill: #8c3f2e; opacity: calc(.6 - var(--dim) * .5); }
+.mull { stroke: #241a1a; stroke-width: 2; fill: none; }
+.tree { fill: #090c17; }
+.road { top: auto; height: 20%;
+    background: linear-gradient(#2e2f3c, #262838 34%, #3e4052 34%, #3e4052 37%, #141724 37%, #0c0e18); }
+.road::after { content: ""; position: absolute; left: 0; right: 0; top: 70%; height: 3px;
+    background: repeating-linear-gradient(90deg, rgba(225, 225, 235, .22) 0 46px, transparent 46px 110px); }
+.road .kerb { position: absolute; inset: 37% 0 0; background: radial-gradient(ellipse 60% 40% at 50% 0, rgba(150, 160, 210, .07), transparent); }
+.fog { top: auto; bottom: 12%; height: 30%; z-index: 1; opacity: .9;
+    background: radial-gradient(ellipse 30% 55% at 20% 55%, rgba(150, 160, 200, .11), transparent),
+                radial-gradient(ellipse 35% 45% at 70% 60%, rgba(150, 160, 200, .09), transparent),
+                linear-gradient(transparent, rgba(120, 130, 175, .08) 55%, transparent);
+    animation: fog 40s ease-in-out infinite alternate; }
+@keyframes fog { to { transform: translateX(8%); } }
+.shade { background: #02030a; opacity: calc(var(--dim) * .78); z-index: 1; transition: opacity .3s; }
+.vignette { z-index: 3; background: radial-gradient(ellipse 80% 75% at 50% 45%, transparent 55%, rgba(0, 0, 0, .55)); }
+.vignette::after { content: ""; position: absolute; inset: 0; opacity: .07; mix-blend-mode: overlay;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+
+/* Lamps: the lantern glass sits 14.6% from the top of each button */
+.lamps { position: absolute; left: 0; right: 0; bottom: 14%; height: 60%; z-index: 2; display: flex;
+    align-items: flex-end; justify-content: space-evenly; padding: 0 2%; }
+.lamp { touch-action: manipulation; position: relative; flex: 0 0 clamp(52px, 10%, 96px); height: 100%; background: none; border: 0; border-radius: 12px; color: inherit; }
+.lamp:focus-visible { outline: 2px solid var(--warm); outline-offset: 2px; }
+.lamp > span, .lantern { position: absolute; left: 50%; transform: translateX(-50%); pointer-events: none; }
+.lantern { bottom: 0; height: 100%; width: auto; aspect-ratio: 40 / 260; stroke: none; overflow: visible; }
+.lantern .iron { fill: #151925; }
+.lantern .hi { fill: rgba(170, 182, 230, .35); }
+.lantern .glass { fill: #1c2234; }
+.lantern .lit { fill: #ffe9b8; opacity: 0; filter: drop-shadow(0 0 4px #ffd58a); }
+.lamp .halo { top: 14.6%; width: 150px; height: 150px; translate: 0 -50%; border-radius: 50%; mix-blend-mode: screen; opacity: 0;
+    background: radial-gradient(circle, rgba(255, 226, 160, .75) 0, rgba(255, 196, 110, .28) 18%, rgba(255, 170, 90, .08) 45%, transparent 70%); }
+.lamp .beam { top: 0; width: 520%; height: 112%; mix-blend-mode: screen; opacity: 0;
+    background: radial-gradient(ellipse 30% 80% at 50% 13%, rgba(255, 196, 120, .30), rgba(255, 180, 100, .10) 50%, transparent 72%);
+    -webkit-mask-image: linear-gradient(transparent, #000 17%); mask-image: linear-gradient(transparent, #000 17%); }   /* light falls downward; the halo covers above */
+.lamp .pool { bottom: -4%; width: 320%; height: 9%; border-radius: 50%; mix-blend-mode: screen; opacity: 0;
+    background: radial-gradient(ellipse, rgba(255, 205, 135, .5), rgba(255, 190, 110, .12) 55%, transparent 72%); }
+.lamp .refl { top: 104%; width: 34%; height: 22%; mix-blend-mode: screen; opacity: 0; filter: blur(3px);
+    background: linear-gradient(rgba(255, 205, 140, .55), rgba(255, 190, 110, .15) 60%, transparent); }
+.lamp .ring { top: 14.6%; width: 34px; height: 34px; translate: 0 -50%; border-radius: 50%; border: 2px solid #ff7a45; opacity: 0; }
+.lamp .pips { top: 0; translate: 0 -120%; display: flex; gap: 4px; }
+.lamp .pips i { width: 7px; height: 7px; border-radius: 50%; background: #fff; box-shadow: 0 0 6px rgba(255, 255, 255, .6); }
+.lamp .key { top: auto; bottom: -26px; font-size: .72rem; color: rgba(235, 232, 226, .45); }
+
+.lamp.on .lit, .lamp.on .halo, .lamp.on .beam, .lamp.on .pool, .lamp.on .refl { opacity: 1; }
+.lamp.flicker .lit, .lamp.flicker .halo, .lamp.flicker .beam, .lamp.flicker .pool, .lamp.flicker .refl { animation: flicker .5s infinite; }   /* 2 per second: below the 3-flash limit */
+.lamp.stubborn .ring { opacity: 1; }
+.lamp.fixed .halo { animation: fixed .4s ease-out; }
+@keyframes flicker { 0%, 100% { opacity: .9; } 40% { opacity: .12; } 60% { opacity: .7; } }
+@keyframes fixed { from { opacity: 1; scale: 1.8; } }
+
+@media (max-width: 560px) {
+    .lamps { height: 46%; padding: 0 1%; }
+    .lamp { flex-basis: 14%; }
+    .lamp .key { display: none; }
+    .lamp .halo { width: 110px; height: 110px; }
+    .moon { top: 17%; right: auto; left: 8%; width: 32px; height: 32px; }
+}
+@media (pointer: coarse) { .lamp .key { display: none; } }
+@media (prefers-reduced-motion: reduce) {
+    .cloud, .fog, .stars.twinkle { animation: none; }
+    .lamp.flicker .lit, .lamp.flicker .halo, .lamp.flicker .beam, .lamp.flicker .pool, .lamp.flicker .refl { animation: pulse 1.6s ease-in-out infinite; }
+    .lamp.fixed .halo { animation: none; }
+    @keyframes pulse { 0%, 100% { opacity: .9; } 50% { opacity: .35; } }
+}
+
+/* Clock, darkness meter, surge */
+.hud { position: absolute; top: 14px; left: 16px; right: 16px; z-index: 4; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.clock { font: 400 1.5rem/1 var(--serif); min-width: 5.2em; }
+.meter { flex: 1 1 140px; max-width: 280px; height: 8px; border-radius: 99px; background: rgba(255, 255, 255, .12); overflow: hidden; }
+.meter span { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #7a83b8, #ff7a45); transition: width .15s linear; }
+.surge { margin-left: auto; padding: 8px 14px; border-radius: 99px; border: 1px solid rgba(255, 213, 138, .5); color: var(--warm); font-size: .88rem; font-weight: 500; }
+.surge:not(:disabled):hover { background: rgba(255, 213, 138, .12); }
+.surge:disabled { opacity: .4; cursor: default; }
+
+/* Start and end card */
+.card { position: absolute; inset: 0; z-index: 5; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+    padding: 24px; text-align: center; background: rgba(5, 7, 18, .72); backdrop-filter: blur(3px); }
+.card[hidden] { display: none; }
+.card h2 { font: 400 clamp(1.5rem, 4vw, 2.1rem)/1.15 var(--serif); max-width: 22ch; }
+.card p { max-width: 44ch; color: rgba(235, 232, 226, .8); }
+.card .best { font-size: .9rem; color: var(--warm); min-height: 1.4em; }
+.card .btn-primary { background: #ff7a45; color: #1a0b04; }
+.card-link { font-size: .88rem; }
+.card-link a { color: var(--warm); }
+.stage.sunrise { background: linear-gradient(#2a2f5c, #c46a4a 70%, #f1a56b); transition: background 1.2s; }
