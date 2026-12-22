@@ -4,28 +4,30 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Kundan Singh</title>
-    <meta name="description" content="Kundan Singh, a backend engineer in Bengaluru, India.">
+    <title>Kundan Singh · Backend tech lead</title>
+    <meta name="description" content="Kundan Singh, a backend tech lead in Bengaluru, India. 8+ years building Go services and data pipelines on AWS and Azure.">
     <meta name="author" content="Kundan Singh">
     <meta name="theme-color" content="#0a0b0d">
-    <meta property="og:title" content="Kundan Singh">
-    <meta property="og:description" content="Kundan Singh, a backend engineer in Bengaluru, India.">
+    <meta property="og:title" content="Kundan Singh · Backend tech lead">
+    <meta property="og:description" content="I build Go services and data pipelines that hold up in production.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://kundansingh.dev/">
-    <meta property="og:image" content="https://avatars.githubusercontent.com/u/81850743?v=4">
-    <meta name="twitter:card" content="summary">
+    <meta property="og:image" content="https://kundansingh.dev/images/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="canonical" href="https://kundansingh.dev/">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz@9..144&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/site.css">
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"Person","name":"Kundan Singh","url":"https://kundansingh.dev/","sameAs":["https://github.com/kundan-kumar-singh","https://www.linkedin.com/in/kundan--singh/"]}
+    {"@context":"https://schema.org","@type":"Person","name":"Kundan Singh","jobTitle":"Backend tech lead","url":"https://kundansingh.dev/","address":{"@type":"PostalAddress","addressLocality":"Bengaluru","addressCountry":"IN"},"knowsAbout":["Go","AWS","Azure","Kubernetes","Data pipelines","Distributed systems"],"sameAs":["https://github.com/kundan-kumar-singh","https://www.linkedin.com/in/kundan--singh/"]}
     </script>
     <script>
         (function () {
+            document.documentElement.classList.add('js');
             var t = localStorage.getItem('theme');
             if (t === 'light' || (!t && window.matchMedia('(prefers-color-scheme: light)').matches)) {
                 document.documentElement.setAttribute('data-theme', 'light');
@@ -35,34 +37,111 @@
 </head>
 
 <body>
-    <header class="top">
-        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme">
-            <i class="fa fa-moon-o t-dark" aria-hidden="true"></i><i class="fa fa-sun-o t-light" aria-hidden="true"></i>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></symbol>
+        <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></symbol>
+        <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></symbol>
+        <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    </svg>
+
+    <header class="top wrap">
+        <a class="mark" href="/">KS</a>
+        <nav aria-label="Sections">
+            <a href="#impact">Impact</a>
+            <a href="#work">What I do</a>
+            <a href="#writing">Writing</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="true">
+            <svg class="t-dark"><use href="#i-moon"/></svg><svg class="t-light"><use href="#i-sun"/></svg>
         </button>
     </header>
 
-    <main class="hero">
-        <div class="hero-bg" aria-hidden="true"></div>
-        <div class="wrap">
-            <div>
-            <h1>Kundan Singh</h1>
-            <p class="lede">Backend engineer in Bengaluru, India.</p>
+    <main>
+        <section class="hero wrap">
+            <p class="eyebrow">Backend tech lead · Bengaluru, India · 8+ years</p>
+            <h1>I build Go services and data pipelines that <em>hold up in production.</em></h1>
+            <p class="lede">Hi, I'm Kundan Singh. I design distributed systems on AWS and Azure, lead small teams, and stay close to the customers who use what we ship.</p>
             <div class="cta-row">
-                <a class="btn btn-primary" href="mailto:kundan_kumar_singh@outlook.com"><i class="fa fa-envelope" aria-hidden="true"></i> Email me</a>
-                <a class="btn-link" href="https://github.com/kundan-kumar-singh" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa fa-github" aria-hidden="true"></i></a>
-                <a class="btn-link" href="https://www.linkedin.com/in/kundan--singh/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
+                <a class="btn btn-primary" href="mailto:kundan_kumar_singh@outlook.com"><svg><use href="#i-mail"/></svg> Email me</a>
+                <button class="btn btn-ghost copy-email" type="button" data-email="kundan_kumar_singh@outlook.com"><svg><use href="#i-copy"/></svg> <span>Copy email</span></button>
+                <a class="text-link" href="https://github.com/kundan-kumar-singh" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a class="text-link" href="https://www.linkedin.com/in/kundan--singh/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
+        </section>
+
+        <section class="impact wrap reveal" id="impact" aria-labelledby="impact-title">
+            <h2 class="label" id="impact-title">Impact</h2>
+            <ul class="stats">
+                <li><strong>1,500</strong><span>customers onboarded in 6 months on a feature I led</span></li>
+                <li><strong>60%</strong><span>fewer on-call alerts after reworking monitoring and alert rules</span></li>
+                <li><strong>16–17</strong><span>engineers coordinated through a data-pipeline migration</span></li>
+                <li><strong>30→85%</strong><span>unit-test coverage, up from 30% to 85%</span></li>
+            </ul>
+        </section>
+
+        <section class="work wrap reveal" id="work" aria-labelledby="work-title">
+            <h2 class="label" id="work-title">What I do</h2>
+            <div class="cards">
+                <article>
+                    <span class="num">01</span>
+                    <h3>Event-driven data pipelines</h3>
+                    <p>Streams and queues that move large amounts of data reliably, including a pipeline migration delivered across several teams.</p>
+                    <p class="tools">Kinesis · SQS · SNS · Databricks · BigQuery</p>
+                </article>
+                <article>
+                    <span class="num">02</span>
+                    <h3>Reliable Go services</h3>
+                    <p>Secure, scalable APIs and services, with the monitoring and on-call habits that keep them quiet at night.</p>
+                    <p class="tools">Go · Kubernetes · AWS · Azure · CloudWatch · MongoDB · Redis</p>
+                </article>
+                <article>
+                    <span class="num">03</span>
+                    <h3>Leading delivery</h3>
+                    <p>Leading a team of 4–5, working with product and other teams, and writing the guides customers actually read.</p>
+                    <p class="tools">System design · Cross-team planning · Documentation</p>
+                </article>
+            </div>
+            <p class="aside">I use Claude Code and GitHub Copilot every day and review everything they write. Currently exploring FinOps and cloud cost efficiency.</p>
+        </section>
+
+        <section class="writing wrap reveal" id="writing" aria-labelledby="writing-title">
+            <div>
+                <h2 class="label" id="writing-title">Writing</h2>
+                <p class="big">I write things down to understand them properly.</p>
+                <p class="muted">My engineering notebook has 60 topics on web APIs, Python, Linux and AWS, each with diagrams, worked examples and questions to check yourself.</p>
+                <ul class="picks">
+                    <li><a href="/notes/web/idempotency/">Idempotency: stop charging people twice</a></li>
+                    <li><a href="/notes/concurrency/asyncio/">asyncio and the one rule never to break</a></li>
+                    <li><a href="/notes/cloud/iam/">IAM: users, roles and policies</a></li>
+                </ul>
             </div>
             <a class="stack" href="/notes/">
                 <span class="sheet">
                     <strong>My engineering notebook</strong>
                     <small>APIs, Python, Linux and AWS, explained with diagrams.</small>
                     <svg viewBox="0 0 220 90" aria-hidden="true"><rect x="2" y="30" width="56" height="30" rx="5"/><rect class="on" x="82" y="30" width="56" height="30" rx="5"/><rect x="162" y="4" width="56" height="30" rx="5"/><rect x="162" y="56" width="56" height="30" rx="5"/><path d="M58 45h24M138 45h12V19h12M150 45v26h12"/></svg>
-                    <em>Open it <span aria-hidden="true">&rarr;</span></em>
+                    <em>Open it <svg aria-hidden="true"><use href="#i-arrow"/></svg></em>
                 </span>
             </a>
-        </div>
+        </section>
+
+        <section class="contact wrap reveal" id="contact" aria-labelledby="contact-title">
+            <h2 id="contact-title">Let's talk.</h2>
+            <p class="muted">Want to talk about backend systems, data pipelines or working together? Email is the quickest way to reach me.</p>
+            <div class="cta-row">
+                <a class="btn btn-primary" href="mailto:kundan_kumar_singh@outlook.com"><svg><use href="#i-mail"/></svg> kundan_kumar_singh@outlook.com</a>
+                <button class="btn btn-ghost copy-email" type="button" data-email="kundan_kumar_singh@outlook.com"><svg><use href="#i-copy"/></svg> <span>Copy</span></button>
+            </div>
+        </section>
     </main>
+
+    <footer class="foot wrap">
+        <span>© 2026 Kundan Singh</span>
+        <span><a href="https://github.com/kundan-kumar-singh" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/kundan--singh/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="/notes/">Notebook</a></span>
+    </footer>
+    <p class="sr-only" role="status" id="status"></p>
 
     <script src="js/main.js"></script>
 </body>
